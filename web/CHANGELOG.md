@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20.1](https://github.com/career-ops-hq/career-ops/compare/web-v0.20.0...web-v0.20.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **node:** raise the Node floor to 22.19 for undici 8 and run shard 1 on it in CI ([#9134](https://github.com/career-ops-hq/career-ops/issues/9134)) ([bdf0e97](https://github.com/career-ops-hq/career-ops/commit/bdf0e97c32da1f0592a53b876e1e91f79eb803e7))
+
 ## [0.20.0](https://github.com/career-ops-hq/career-ops/compare/web-v0.19.0...web-v0.20.0) (2026-12-16)
 
 
